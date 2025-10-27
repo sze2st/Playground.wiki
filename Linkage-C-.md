@@ -1,0 +1,1 @@
+``Visual Studio Linker complains about undefined symbol  (LNK2001)
